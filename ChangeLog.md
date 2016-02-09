@@ -1,6 +1,10 @@
 # ChangLog
 
 
+在第二层，第三层之间，加了一个pooling， see what happens
+
+
+
 在第三层layer上面加了dropout, 效果变好 ->0.35, 觉得网络整体容量大了，但还是出现了类似overfitting的情况，可能需要pooling或者继续drop
 
 
