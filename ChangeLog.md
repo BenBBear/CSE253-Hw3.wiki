@@ -1,6 +1,8 @@
 # ChangLog
 
-1. add relu activation function between fc1 and fc2
+0. rollback, 就用这个了。 找时间应该试用各种caffe 网络 modal， 来进行学习。
+
+1. add relu activation function between fc1 and fc2, no good
 
 
 2. add another conv layer, ->0.3901
