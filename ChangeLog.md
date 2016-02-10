@@ -1,6 +1,8 @@
 # ChangLog
 
 
+add another conv layer, ->0.3901
+
 Now I add another drop between the two fc layer, but now I think I should count the total number of parameter inside a network, and use it as a tunning tool. 果然最后结果不好
 
 
