@@ -1,6 +1,9 @@
 # ChangLog
 
 
+Now I add another drop between the two fc layer, but now I think I should count the total number of parameter inside a network, and use it as a tunning tool.
+
+
 在第二层，第三层之间，加了一个pooling， see what happens ----> 
 1. reach 3.839 at 1600, good
 2. 3.893, at 19000
