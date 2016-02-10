@@ -1,7 +1,9 @@
 # ChangLog
 
 
-在第二层，第三层之间，加了一个pooling， see what happens ----> reach 3.839 at 16200, good
+在第二层，第三层之间，加了一个pooling， see what happens ----> 
+1. reach 3.839 at 1600, good
+2. 3.893, at 19000
 
 
 
